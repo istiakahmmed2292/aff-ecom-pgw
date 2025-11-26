@@ -35,4 +35,16 @@ return [
         ],
     ],
 
+    'bkash' => [
+        'app_key' => env('BKASH_APP_KEY'),
+        'app_secret' => env('BKASH_APP_SECRET'),
+        'username' => env('BKASH_USERNAME'),
+        'password' => env('BKASH_PASSWORD'),
+        'base_url' => env('BKASH_BASE_URL'),
+        'grant_token_url' => env('BKASH_GRANT_TOKEN_URL'),
+        'create_payment_url' => env('BKASH_CREATE_PAYMENT_URL'),
+        'execute_payment_url' => env('BKASH_EXECUTE_PAYMENT_URL'),
+        'query_payment_url' => env('BKASH_QUERY_PAYMENT_URL'),
+    ],
+
 ];
